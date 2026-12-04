@@ -1,0 +1,20 @@
+{
+  "name": "imgkit",
+  "package": "imgkit",
+  "version": "1.0.0",
+  "title": "مكتبة imgkit — مكتبة imgkit للغة APL للغة APL",
+  "description": "مكتبة imgkit للغة APL. كلمات عربية للغة APL تلف حزمة imgkit.",
+  "entry": "imgkit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "imgkit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "imgkit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-imgkit"
+}
